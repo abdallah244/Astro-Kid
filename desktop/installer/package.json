@@ -8,8 +8,8 @@
   "main": "main.js",
   "scripts": {
     "prepare": "node scripts/prepare-spike.mjs",
-    "dev": "node scripts/prepare-spike.mjs && electron . --dev",
-    "build": "node scripts/prepare-spike.mjs && electron-builder --win portable"
+    "dev": "node init && node scripts/prepare-spike.mjs && electron . --dev",
+    "build": "node init && node scripts/prepare-spike.mjs && electron-builder --win portable"
   },
   "dependencies": {
     "7zip-bin": "^5.2.0"

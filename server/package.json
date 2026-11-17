@@ -8,8 +8,8 @@
     "node": ">=20.0.0"
   },
   "scripts": {
-    "dev": "node --watch src/server.js",
-    "start": "node src/server.js",
+    "dev": "node init && node --watch src/server.js",
+    "start": "node init && node src/server.js",
     "migrate": "node scripts/migrate.js",
     "export-marketing": "node scripts/export-marketing.js",
     "signups": "node scripts/signups.js",

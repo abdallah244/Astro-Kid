@@ -19,8 +19,6 @@ desktop/game-dist/
 
 
 # Environment & local secrets
-.env
-.env.*
 !.env.example
 !game/.env.example
 !server/.env.example
@@ -47,3 +45,4 @@ desktop.ini
 /releases/*
 !/releases/.gitkeep
 /backups/
+config.bat

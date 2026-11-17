@@ -9,8 +9,8 @@
   "scripts": {
     "prepare:game": "node scripts/prepare-game.mjs",
     "make:icons": "node scripts/make-icons.mjs",
-    "start": "npm run prepare:game && electron .",
-    "dev": "npm run prepare:game && electron . --dev",
+    "start": "node init && npm run prepare:game && electron .",
+    "dev": "node init && npm run prepare:game && electron . --dev",
     "test": "node --test test/*.test.js",
     "smoke": "node scripts/smoke.mjs",
     "dist:dir": "npm run prepare:game && npm run make:icons && electron-builder --win dir",
